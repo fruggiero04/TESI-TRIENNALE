@@ -42,17 +42,9 @@ L'ottimizzazione ha individuato una configurazione d'impianto economicamente sos
 
 La robustezza dell'ottimo è stata verificata su 10 seed indipendenti, quantificando la stabilità della soluzione rispetto alla casualità dell'algoritmo.
 
-<!-- 
-SCREENSHOT — inserisci qui le immagini della dashboard.
-Per aggiungerle: carica i file .png nella cartella del repository (es. /img)
-e richiamali così:
-
-![Configurazione ottima dell'impianto](img/dashboard_config.png)
-![Analisi economica e confronto TCO](img/dashboard_economia.png)
-![Digital Twin — stima in tempo reale](img/digital_twin.png)
-
-Suggerimento: 2-3 screenshot ben scelti valgono più di qualsiasi descrizione.
--->
+![Configurazione ottima dell'impianto](ConfigurazioneOttima.png)
+![Digital Twin — stima in tempo reale](DigitalTwin.png)
+![Confronto_TCO](ControntoTCO.png)
 
 ---
 
