@@ -44,7 +44,7 @@ La robustezza dell'ottimo è stata verificata su 10 seed indipendenti, quantific
 
 ![Configurazione ottima dell'impianto](ConfigurazioneOttima.png)
 ![Digital Twin — stima in tempo reale](DigitalTwin.png)
-![Confronto_TCO](ControntoTCO.png)
+![Confronto_TCO](ConfrontoTCO.png)
 
 ---
 
